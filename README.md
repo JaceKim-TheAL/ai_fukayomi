@@ -29,4 +29,20 @@
 - 즐겨보던 드라마가 채널의 소재로
  
 
+### 영상로딩 오류
+- 파일당 100MB 제한
+```
+git status
+
+git reset --soft origin/main
+
+git restore --staged .
+``` 
+- .mp4는 터미널 명령어가 아니라 .gitignore 파일 안에 적어두는 규칙이에요. 
+  - 하위 폴더에 있는 mp4까지 전부 자동으로 제외돼서, git add .를 해도 mp4는 올라가지 않습니다.
+  - 터미널에서 바로 추가하려면 이렇게 입력하세요.
+```
+Add-Content .gitignore "*.mp4"
+
+```
 
