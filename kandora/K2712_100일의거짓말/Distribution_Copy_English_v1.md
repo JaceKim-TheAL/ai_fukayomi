@@ -4,6 +4,13 @@ Posting copy for the 100 Days of Deception finale explainer (long-form) and its 
 Copy the text inside each code block as-is.
 Replace `[LONG-FORM URL]` with the actual URL after uploading.
 
+<table>
+  <tr>
+    <td><img src="./product-en/KoreaBB_100Days_Thumbnail_EN_v1.jpg" height="300"></td>
+    <td><img src="./product-en/KoreaBB_100Days_Shorts_EN_Cover_v1.jpg" height="300"></td>
+  </tr>
+</table>
+
 ---
 
 ## 1. Explainer video (YouTube long-form · 9 min 49 sec)
