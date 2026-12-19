@@ -13,6 +13,9 @@
 
 <table>
   <tr>
+    <td><b>1부.</b></td>
+  </tr>
+  <tr>
     <td><img src="./images/하얀늑대들_1부_포스터.webp"> </td>
     <td><img src="./images/하얀늑대들_2부_포스터.webp"> </td>
     <td><img src="./images/하얀늑대들_3부_포스터.webp"> </td>
