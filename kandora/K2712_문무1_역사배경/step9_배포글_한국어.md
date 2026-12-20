@@ -1,5 +1,13 @@
 # 문무 2편 step9 배포글 · 한국어
 《문무》 역사 배경 해설 영상(롱폼)과 홍보 쇼츠 게시 문구 모음입니다. 코드 블록 안을 그대로 복사해 붙여넣으세요. `[롱폼URL]` 부분만 업로드 후 실제 URL로 바꾸세요.
+
+<table>
+  <tr>
+    <td><img src="./images/thumbnail-kr_v3.jpg" height="500"></td>
+    <td><img src="./images/shorts-cover-kr_v3.jpg" height="500"></td>
+  </tr>
+<table>
+
 ---
 ## 1. 해설 영상 (유튜브 롱폼 · 약 10분 45초)
 ### 제목
