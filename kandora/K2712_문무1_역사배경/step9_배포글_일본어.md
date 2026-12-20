@@ -1,5 +1,13 @@
 # 후카요미 2편 step9 배포글 · 일본어
 『Sword & Silence』歴史背景解説動画（ロング）＋宣伝ショーツの投稿文まとめです。コードブロックの中身をそのままコピーして貼り付けてください。`[ロング動画URL]` の部分だけ、アップロード後に実際のURLへ差し替えてください。
+
+<table>
+  <tr>
+    <td><img src="./images/thumbnail-jp_v3.jpg" height="500"></td>
+    <td><img src="./images/shorts-cover-jp_v3.jpg" height="500"></td>
+  </tr>
+<table>
+
 ---
 ## 1. 解説動画（YouTube ロング · 約12分27秒）
 ### タイトル

@@ -1,5 +1,13 @@
 # 코리아BB 2편 step9 배포글 · 영어
 Sword & Silence historical background explainer (long-form) and promo Shorts posting copy. Copy each code block as-is. Replace `[LONG_VIDEO_URL]` with the actual URL after upload.
+
+<table>
+  <tr>
+    <td><img src="./images/thumbnail-en_v3.jpg" height="500"></td>
+    <td><img src="./images/shorts-cover-en_v3.jpg" height="500"></td>
+  </tr>
+<table>
+
 ---
 ## 1. Explainer video (YouTube long-form, about 12 min 26 sec)
 ### Title
