@@ -15,14 +15,14 @@
   <tr align="center">
     <td><b>1부. 캡틴카셀</b></td>
     <td><b>2부. 아린티아의 여왕</b></td>
-    <td><b>3부. 하늘산맥에서 온 바법사</b></td>
+    <td><b>3부. 하늘산맥에서 온 마법사</b></td>
     <td><b>4부. 죽지않는자들의 군주</b></td>
   </tr>
   <tr align="center">
-    <td><img src="./images/하얀늑대들_1부_포스터.webp"> </td>
-    <td><img src="./images/하얀늑대들_2부_포스터.webp"> </td>
-    <td><img src="./images/하얀늑대들_3부_포스터.webp"> </td>
-    <td><img src="./images/하얀늑대들_4부_포스터.webp"> </td>
+    <td><img src="./images/하얀늑대들_포스터_1부.webp"> </td>
+    <td><img src="./images/하얀늑대들_포스터_2부.webp"> </td>
+    <td><img src="./images/하얀늑대들_포스터_3부.webp"> </td>
+    <td><img src="./images/하얀늑대들_포스터_4부.webp"> </td>
   </tr>
   <tr valign="top">
     <td>농부 차림 카셀 앞에 기사들이 무릎 꿇고, 뒤에는 검은 기사와 불타는 성이에요. </td>
