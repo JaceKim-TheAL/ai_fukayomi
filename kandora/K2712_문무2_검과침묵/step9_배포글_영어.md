@@ -68,7 +68,7 @@ Full explainer on YouTube. Link in profile.
 ### Threads post
 ```text
 Kim Chunchu and Kim Yushin, two heroes born of what they lacked. How to read episodes 10–12 of the drama. (Spoiler warning)
-[LONG_VIDEO_URL]
+https://youtu.be/tBMaVWscoFM
 ```
 ### Pinned comment (Shorts)
 ```text
