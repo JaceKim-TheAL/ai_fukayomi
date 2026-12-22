@@ -9,7 +9,7 @@
     <td><b>TITLE</b></td>       
     <td><b>POSTER</b></td>  
   </tr>
-  <tr>
+  <tr onclick="location.href='./K2612_100일의거짓말/'" style="cursor:pointer">
     <td align="center"><b>1</b></td>       
     <td><b>100일의 거짓말</b></td>      
     <td><img src="./K2612_100일의거짓말/product-kr/J프로젝트_100일의거짓말_한국어_썸네일_v1.jpg" width="200"></td>       
@@ -19,7 +19,7 @@
     <td><b>문무1 - 역사 배경</b></td>      
     <td><img src="./K2612_문무1_역사배경/images/thumbnail-kr_v3.jpg" width="200"></td>       
   </tr>
-  <tr>
+  <tr onclick=>
     <td align="center"><b>3</b></td>       
     <td><b>문무2 - 검과 침묵</b></td>      
     <td><img src="./K2612_문무2_검과침묵/images/thumbnail_kr_v7.jpg" width="200"></td>       
