@@ -5,6 +5,13 @@
 각 코드 블록 아래에 한국어 뜻을 붙였습니다.
 쇼츠 영상: munmu03-shorts_en_v3.mp4, 쇼츠 커버: shorts-cover_en_v5.jpg (풀샷 포스터형)
 
+<table>
+  <tr>
+    <td><img src="./images/thumbnail_en_v4.jpg" height="500"></td>
+    <td><img src="./images/shorts-cover_en_v5.jpg" height="500"></td>
+  </tr>
+<table>
+
 ---
 ## 1. 유튜브 쇼츠 (about 36 sec)
 
@@ -47,6 +54,8 @@ He appears killing a king from the very start of the drama, and viewers say he c
 Some call him the hero who stood against a giant empire. Others call him the traitor who killed his king.
 Find the answer in the full video. Link in profile.
 ⚠️ Covers episodes 1–4 of the drama.
+https://youtu.be/kgHrgYR_Ykc
+
 #SwordAndSilence #JangHyuk #YeonGaesomun #KDrama #KoreanDrama #KoreanHistory #Goguryeo
 ```
 한국어 뜻: 장혁, 그가 돌아왔습니다! 왕을 벤 남자가 왜 영웅으로 불릴까요? 압도적인 사극 연기, 대역 없는 리얼 액션, 폭넓은 장르 소화력을 갖춘 베테랑 한류 스타가 문무에서 고구려의 연개소문을 맡았습니다. 드라마 시작부터 왕을 베는 모습으로 등장해 주인공보다 먼저 시청자를 잡았다는 그 남자. 연개소문은 어떤 인물일까요? 누군가는 거대한 제국과 맞선 영웅이라 하고, 누군가는 왕을 벤 역적이라 합니다. 그 답은 프로필 링크의 본편에서 확인해 주세요.
@@ -69,7 +78,7 @@ The veteran Hallyu star loved for his overwhelming historical-drama acting and r
 He appears killing a king from the very start of the drama, and viewers say he captured them before the hero did. So why is he called a hero?
 Some call him the hero who stood against a giant empire. Others call him the traitor who killed his king.
 Watch the real story of the man who killed a king in the full video below. (Spoiler warning for episodes 1–4)
-[LONG_VIDEO_URL]
+https://youtu.be/kgHrgYR_Ykc
 ```
 한국어 뜻: 장혁, 그가 돌아왔습니다! 압도적인 사극 연기와 대역 없는 리얼 액션으로 사랑받아 온 베테랑 한류 스타 장혁이 문무에서 고구려의 연개소문을 맡았습니다. 드라마 시작부터 왕을 베는 모습으로 등장해 주인공보다 먼저 시청자를 잡았다는 그 남자. 그런데 왜 그는 영웅으로 불릴까요? 누군가는 거대한 제국과 맞선 영웅이라 하고, 누군가는 왕을 벤 역적이라 합니다. 왕을 벤 남자의 진짜 이야기는 아래 본편에서 확인해 주세요. (드라마 1–4회 스포일러 주의)
 
@@ -81,7 +90,8 @@ Watch the real story of the man who killed a king in the full video below. (Spoi
 Jang Hyuk is back!
 The veteran Hallyu star of overwhelming historical acting and no-double action now plays Yeon Gaesomun in Sword & Silence.
 Why is the man who killed a king called a hero? Find out in the full video. (Spoilers for eps. 1–4)
-[LONG_VIDEO_URL]
+https://youtu.be/kgHrgYR_Ykc
+
 #SwordAndSilence #JangHyuk #YeonGaesomun
 ```
 한국어 뜻: 장혁, 그가 돌아왔습니다! 압도적인 사극 연기와 대역 없는 액션의 베테랑 한류 스타가 문무에서 연개소문을 맡았습니다. 왕을 벤 남자가 왜 영웅으로 불릴까요? 그 답은 본편에서 확인해 주세요. (1–4회 스포일러 주의)

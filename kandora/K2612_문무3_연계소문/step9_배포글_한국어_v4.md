@@ -4,6 +4,13 @@
 코드 블록 안을 그대로 복사해 붙여넣으세요. `[롱폼URL]` 자리만 이미 게시된 롱폼 주소로 바꾸세요.
 쇼츠 영상: munmu03-shorts_kr_v3.mp4, 쇼츠 커버: shorts-cover_kr_v5.jpg (풀샷 포스터형)
 
+<table>
+  <tr>
+    <td><img src="./images/thumbnail_kr_v4.jpg" height="500"></td>
+    <td><img src="./images/shorts-cover_kr_v5.jpg" height="500"></td>
+  </tr>
+<table>
+
 ---
 ## 1. 유튜브 쇼츠 (약 36초)
 

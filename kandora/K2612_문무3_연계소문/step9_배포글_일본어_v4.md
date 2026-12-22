@@ -6,6 +6,13 @@
 쇼츠 영상: munmu03-shorts_jp_v3.mp4, 쇼츠 커버: shorts-cover_jp_v5.jpg (풀샷 포스터형)
 주의: 일본어 인물명 읽기는 추정 표기입니다. 일본 공식 제목과 자막 표기 확인 시 교체하세요.
 
+<table>
+  <tr>
+    <td><img src="./images/thumbnail_jp_v4.jpg" height="500"></td>
+    <td><img src="./images/shorts-cover_jp_v5.jpg" height="500"></td>
+  </tr>
+<table>
+
 ---
 ## 1. 유튜브 쇼츠 (약 41초)
 
