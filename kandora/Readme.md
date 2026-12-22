@@ -14,7 +14,7 @@
     <td><b>1</b></td>       
     <td align="left"><b>100일의 거짓말</b></td>      
     <td><img src="./K2612_100일의거짓말/product-kr/J프로젝트_100일의거짓말_한국어_썸네일_v1.jpg" width="200"></td>       
-    <td><a href="./">[바로가기]</a></td>      
+    <td><a href="./K2612_100일의거짓말/">[바로가기]</a></td>      
   </tr>
   <tr align="center">
     <td><b>2</b></td>       
