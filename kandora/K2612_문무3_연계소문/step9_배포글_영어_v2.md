@@ -61,7 +61,7 @@ Full explainer on YouTube. Link in profile.
 ### 스레드 게시글
 ```text
 Jang Hyuk is back! Yeon Gaesomun, the man who killed a king — hero or traitor? How to read episodes 1–4. (Spoiler warning)
-[LONG_VIDEO_URL]
+https://youtu.be/kgHrgYR_Ykc
 ```
 ### 쇼츠 고정 댓글
 ```text
