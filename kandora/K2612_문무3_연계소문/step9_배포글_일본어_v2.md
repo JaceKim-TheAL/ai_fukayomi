@@ -6,7 +6,7 @@
 <table>
   <tr>
     <td><img src="./images/thumbnail_jp_v4.jpg" height="500"></td>
-    <td><img src="./images/shorts-cover_jp_v4.jpg" height="500"></td>
+    <td><img src="./images/shorts-cover_jp_v5.jpg" height="500"></td>
   </tr>
 <table>
 
