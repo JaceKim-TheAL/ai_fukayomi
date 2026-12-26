@@ -98,7 +98,7 @@ Put this in the body field, not the topic field.
 ```
 Song Hye-kyo and Gong Yoo — how did they endure an era when entertainers were called "tantara"? Welcomed not by a limousine but by a small truck, is the Tantara ending a happy ending? Our ending-explained video is up.
 https://youtu.be/9PhSag4XJ0M
-```
+``` 
 
 ## X Sentence
 ```
