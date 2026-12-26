@@ -3,6 +3,8 @@
 Author: Kim Director
 Date: 2026-12-27
 
+https://youtu.be/9PhSag4XJ0M
+
 ## Deployment Files
 - Long-form: Tantara_롱폼_en_v1.mp4
 - Shorts: Tantara_쇼츠_en_v1.mp4
@@ -46,6 +48,8 @@ Source: Netflix official trailer / stills
 
 #Tantara #SongHyekyo #GongYoo #KimSeolhyun #ChaSeungwon #NohHeekyung #Netflix #Kdrama #EndingExplained
 ```
+태그: Tantara, SongHyekyo, GongYoo, KimSeolhyun, ChaSeungwon, NohHeekyung, Netflix, Kdrama, EndingExplained
+
 
 ## YouTube Pinned Comment
 ```
@@ -81,7 +85,9 @@ Replace only the long-form URL placeholder with the actual link.
 Song Hye-kyo, Gong Yoo, Kim Seol-hyun, and Cha Seung-won — how did they endure an era when entertainers were called "tantara"?
 For two people who collapsed before success, what remained at the end — success, or people?
 Welcomed not by a limousine but by a small truck — is this a happy ending?
-Check the full ending explanation here. [롱폼 URL]
+Check the full ending explanation here. 
+https://youtu.be/9PhSag4XJ0M
+
 Source: Netflix official trailer / stills
 #Tantara #SongHyekyo #GongYoo #KimSeolhyun #ChaSeungwon #NohHeekyung #Netflix #Kdrama #EndingExplained
 ```
@@ -91,11 +97,15 @@ Put this in the body field, not the topic field.
 
 ```
 Song Hye-kyo and Gong Yoo — how did they endure an era when entertainers were called "tantara"? Welcomed not by a limousine but by a small truck, is the Tantara ending a happy ending? Our ending-explained video is up.
+https://youtu.be/9PhSag4XJ0M
 ```
 
 ## X Sentence
 ```
-Song Hye-kyo and Gong Yoo in the tantara era. Welcomed not by a limousine but by a small truck — our Tantara ending explained. #Tantara #SongHyekyo #GongYoo
+Song Hye-kyo and Gong Yoo in the tantara era. Welcomed not by a limousine but by a small truck — our Tantara ending explained. 
+https://youtu.be/9PhSag4XJ0M
+
+#Tantara #SongHyekyo #GongYoo
 ```
 
 ## Thumbnail and Cover Notes
@@ -113,6 +123,6 @@ Song Hye-kyo and Gong Yoo in the tantara era. Welcomed not by a limousine but by
 - YouTube Shorts:
 - Related video link:
 - Pinned comment:
-- Instagram Reel:
+- Instagram Reel: 
 - Threads:
 - X:
