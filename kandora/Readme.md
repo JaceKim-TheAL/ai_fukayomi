@@ -44,3 +44,12 @@
 </table>
 
 
+### KBB 홍보 댓글달기
+> 안녕 여긴한국이야! 한국 드라마를 좋아하고 그 이면에 숨겨진 진짜 한국 역사가 궁금하다면, 저희 채널 'Korea Beyond Battles'를 방문해 응원과 격려를 보내주세요. 만약 다뤘으면 하는 한국 드라마가 있다면, 댓글로 추천해 주세요. 감사해요!
+
+```
+Hello from Korea! If you love Korean dramas and are curious about the real Korean history behind them, please visit our channel Korea Beyond Battles and leave us some support and encouragement. 
+And if there is a K-drama you would like us to cover, please recommend it in the comments. Thank you!
+```
+
+
