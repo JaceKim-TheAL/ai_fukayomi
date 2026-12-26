@@ -43,9 +43,11 @@ https://youtu.be/dGVJwRQQY9w
 
 ## Threads
 坂口健太郎、なぜこんなに怖く変わったのでしょうか。プルンギルは犯人を探す物語ではありません。結末に残ったのはキム・ソクの選択でした。
+
 https://youtu.be/dGVJwRQQY9w
 
 ## X
 坂口健太郎、なぜこんなに怖く変わったのか。プルンギルの結末は犯人ではなくキム・ソクの選択でした。
+
 https://youtu.be/dGVJwRQQY9w
 
